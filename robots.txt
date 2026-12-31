@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://charliekinghomeandgarden.co.uk/sitemap.xml
